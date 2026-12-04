@@ -145,6 +145,9 @@ persistence:
   annotations: {}
   # existingClaim: ""
   # hostPath: /data
+  # nfs: 
+  #   server:
+  #   path:
 
 lifecycle:
   enabled: false
@@ -235,4 +238,4 @@ extraConfigmapMounts: []
 extraPorts: []
   # - name: minecraft
   #   port: 25565
-  #   protocol: tcp
+  #   protocol: TCP
