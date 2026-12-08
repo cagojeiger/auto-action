@@ -1,4 +1,4 @@
-ARG CODE_SERVER_VERSION=4.146.0
+ARG CODE_SERVER_VERSION=4.149.0
 
 # =============================================
 # 1) Builder Stage
